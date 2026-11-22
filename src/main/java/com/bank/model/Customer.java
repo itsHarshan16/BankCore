@@ -1,33 +1,25 @@
-
 package com.bank.model;
-
 import java.time.LocalDateTime;
-
 public class Customer {
-
-    private long customerId;
+	private long customerId;
     private String name;
     private String email;
     private String phone;
     private LocalDateTime createdAt;
-
     public Customer() {
     }
-
     public Customer(String name, String email, String phone) {
         this.name = name;
         this.email = email;
         this.phone = phone;
     }
-
     public long getCustomerId() {
         return customerId;
     }
-
+    
     public void setCustomerId(long customerId) {
         this.customerId = customerId;
     }
-
     public String getName() {
         return name;
     }
